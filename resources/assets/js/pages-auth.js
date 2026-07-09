@@ -7,72 +7,72 @@ document.addEventListener('DOMContentLoaded', function () {
   (() => {
     const formAuthentication = document.querySelector('#formAuthentication');
 
-    // Form validation untuk login / register
+    // Form validation for Add new record
     if (formAuthentication && typeof FormValidation !== 'undefined') {
       FormValidation.formValidation(formAuthentication, {
         fields: {
           username: {
             validators: {
               notEmpty: {
-                message: 'Silakan masukkan nama pengguna'
+                message: 'Please enter username'
               },
               stringLength: {
                 min: 6,
-                message: 'Nama pengguna minimal 6 karakter'
+                message: 'Username must be more than 6 characters'
               }
             }
           },
           email: {
             validators: {
               notEmpty: {
-                message: 'Silakan masukkan email Anda'
+                message: 'Please enter your email'
               },
               emailAddress: {
-                message: 'Silakan masukkan alamat email yang valid'
+                message: 'Please enter a valid email address'
               }
             }
           },
           'email-username': {
             validators: {
               notEmpty: {
-                message: 'Silakan masukkan email atau nama pengguna'
+                message: 'Please enter email / username'
               },
               stringLength: {
                 min: 6,
-                message: 'Nama pengguna minimal 6 karakter'
+                message: 'Username must be more than 6 characters'
               }
             }
           },
           password: {
             validators: {
               notEmpty: {
-                message: 'Silakan masukkan kata sandi'
+                message: 'Please enter your password'
               },
               stringLength: {
                 min: 6,
-                message: 'Kata sandi minimal 6 karakter'
+                message: 'Password must be more than 6 characters'
               }
             }
           },
           'confirm-password': {
             validators: {
               notEmpty: {
-                message: 'Silakan konfirmasi kata sandi'
+                message: 'Please confirm password'
               },
               identical: {
                 compare: () => formAuthentication.querySelector('[name="password"]').value,
-                message: 'Konfirmasi kata sandi tidak cocok'
+                message: 'The password and its confirmation do not match'
               },
               stringLength: {
                 min: 6,
-                message: 'Kata sandi minimal 6 karakter'
+                message: 'Password must be more than 6 characters'
               }
             }
           },
           terms: {
             validators: {
               notEmpty: {
-                message: 'Anda harus menyetujui syarat & ketentuan'
+                message: 'Please agree to terms & conditions'
               }
             }
           }
@@ -97,10 +97,11 @@ document.addEventListener('DOMContentLoaded', function () {
       });
     }
 
-    // Two Steps Verification untuk input angka
+    // Two Steps Verification for numeral input mask
     const numeralMaskElements = document.querySelectorAll('.numeral-mask');
 
-    const formatNumeral = value => value.replace(/\D/g, ''); // hanya angka
+    // Format function for numeral mask
+    const formatNumeral = value => value.replace(/\D/g, ''); // Only keep digits
 
     if (numeralMaskElements.length > 0) {
       numeralMaskElements.forEach(numeralMaskEl => {

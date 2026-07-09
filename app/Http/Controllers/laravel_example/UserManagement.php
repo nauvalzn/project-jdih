@@ -117,39 +117,6 @@ class UserManagement extends Controller
    * @param  \Illuminate\Http\Request  $request
    * @return \Illuminate\Http\Response
    */
-<<<<<<< HEAD
-public function store(Request $request)
-{
-    $userID = $request->id;
-
-    // Cek email unik untuk create & update
-    $userEmail = User::where('email', $request->email)
-        ->when($userID, function ($query) use ($userID) {
-            $query->where('id', '!=', $userID);
-        })
-        ->first();
-
-    if ($userEmail) {
-        return response()->json(['message' => "Email sudah digunakan"], 422);
-    }
-
-    if ($userID) {
-        // update user
-        User::updateOrCreate(
-            ['id' => $userID],
-            ['name' => $request->name, 'email' => $request->email]
-        );
-        return response()->json('Updated');
-    } else {
-        // create user baru
-        User::create([
-            'name' => $request->name,
-            'email' => $request->email,
-            'password' => bcrypt(Str::random(10)),
-        ]);
-        return response()->json('Created');
-    }
-=======
   public function store(Request $request)
 {
     $userID = $request->id;
@@ -193,7 +160,6 @@ public function store(Request $request)
             'message' => 'Created'
         ]);
     }
->>>>>>> 9da10fc43eb40aca2e0bfe464962ea65581f6528
 }
 
 

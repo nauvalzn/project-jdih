@@ -7,7 +7,7 @@ $configData = Helper::appClasses();
 @extends('layouts/commonMaster')
 
 @php
-/* Display elementsda */
+/* Display elements */
 $contentNavbar = $contentNavbar ?? true;
 $containerNav = $containerNav ?? 'container-xxl';
 $isNavbar = $isNavbar ?? true;

@@ -47,39 +47,6 @@
                     </div>
                     <!-- /Logo -->
 
-<<<<<<< HEAD
-        <div class="card-body mt-1">
-          <h4 class="mb-1">Selamat Datang {{config('variables.templateName')}}</h4>
-          <p class="mb-5">Silahkan masuk ke akun anda</p>
-
-          <form id="formAuthentication" class="mb-5" action="{{url('/')}}" method="GET">
-            <div class="form-floating form-floating-outline mb-5 form-control-validation">
-              <input type="text" class="form-control" id="email" name="email-username"
-                placeholder="Masukkan email atau nama pengguna Anda" autofocus />
-              <label for="email">Email atau Nama Pengguna</label>
-            </div>
-            <div class="mb-5">
-              <div class="form-password-toggle form-control-validation">
-                <div class="input-group input-group-merge">
-                  <div class="form-floating form-floating-outline">
-                    <input type="password" id="password" class="form-control" name="password"
-                      placeholder="&#xb7;&#xb7;&#xb7;&#xb7;&#xb7;&#xb7;&#xb7;&#xb7;&#xb7;&#xb7;&#xb7;&#xb7;"
-                      aria-describedby="password" />
-                    <label for="password">Kata Sandi</label>
-                  </div>
-                  <span class="input-group-text cursor-pointer"><i
-                      class="icon-base ri ri-eye-off-line icon-20px"></i></span>
-                </div>
-              </div>
-            </div>
-            <div class="mb-5 d-flex justify-content-between mt-5">
-              <div class="form-check mt-2">
-                <input class="form-check-input" type="checkbox" id="remember-me" />
-                <label class="form-check-label" for="remember-me">Ingat Saya</label>
-              </div>
-              <a href="{{url('auth/forgot-password-basic')}}" class="float-end mb-1 mt-2">
-                <span>Lupa Kata Sandi</span>
-=======
                     <div class="card-body mt-1">
                         <h4 class="mb-1">Selamat Datang ! 👋</h4>
                         <p class="mb-5">Silakan masuk ke akun Anda</p>
@@ -132,7 +99,6 @@
               </div>
               <a href="{{ url('auth/forgot-password-basic') }}" class="float-end mb-1 mt-2">
                 <span>Lupa Password?</span>
->>>>>>> 9da10fc43eb40aca2e0bfe464962ea65581f6528
               </a>
             </div> --}}
 
@@ -161,28 +127,7 @@
                     data-app-light-img="illustrations/auth-basic-login-mask-light.png"
                     data-app-dark-img="illustrations/auth-basic-login-mask-dark.png" />
             </div>
-<<<<<<< HEAD
-            <div class="mb-5">
-              <button class="btn btn-primary d-grid w-100" type="submit">Masuk</button>
-            </div>
-          </form>
-
-          <p class="text-center mb-5">
-            <span>Baru di platform kami?</span>
-            <a href="{{url('auth/register-basic')}}">
-              <span>Buat akun</span>
-            </a>
-          </p>
-
-         
-      <!-- /Login -->
-      <img alt="mask" src="{{asset('assets/img/illustrations/auth-basic-login-mask-'.$configData['theme'].'.png') }}"
-        class="authentication-image d-none d-lg-block"
-        data-app-light-img="illustrations/auth-basic-login-mask-light.png"
-        data-app-dark-img="illustrations/auth-basic-login-mask-dark.png" />
-=======
         </div>
->>>>>>> 9da10fc43eb40aca2e0bfe464962ea65581f6528
     </div>
 
 
